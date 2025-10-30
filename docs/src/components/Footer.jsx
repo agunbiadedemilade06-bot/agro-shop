@@ -40,7 +40,7 @@ const Footer = () => (
         </div>
       </div>
       <div className="mt-8 pt-4 border-t border-gray-700 text-center text-sm text-gray-500">
-        &copy; 2024 FarmFresh. All rights reserved.
+        &copy;  @ 2024 Demmy development. All right reserved
       </div>
     </div>
   </footer>
